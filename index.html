@@ -7,6 +7,9 @@
     <link rel="icon" type="image/png" href="/assets/logo-moegi-digital.png" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://moegidigital.web.id/" />
+    <link rel="alternate" hreflang="id" href="https://moegidigital.web.id/" />
+    <link rel="alternate" hreflang="en" href="https://moegidigital.web.id/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://moegidigital.web.id/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Moegi Digital" />
     <meta property="og:title" content="Moegi Digital — Konten yang Bicara dengan Bahasa Pelanggan Anda" />
@@ -122,6 +125,11 @@
         .brand-text b { font-size: 1.05rem; }
       }
 
+      .lang-switch { display:flex; align-items:center; gap:6px; font-size:.9rem; font-weight:700; white-space:nowrap; }
+      .lang-switch a { color:var(--dark-muted); text-decoration:none; padding:8px 4px; }
+      .lang-switch a:hover { color:var(--gold-light); }
+      .lang-switch a[aria-current="page"] { color:var(--gold-light); text-decoration:underline; text-underline-offset:4px; }
+      .lang-switch span { color:#6b5d49; }
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 9px;
         min-height: 52px; padding: 12px 24px; border-radius: 4px;
@@ -571,6 +579,7 @@
           <a href="#tarif">Tarif</a>
           <a href="#kontak">Kontak</a>
         </nav>
+        <nav class="lang-switch" aria-label="Pilih bahasa / Choose language"><a href="/" hreflang="id" aria-current="page">ID</a><span aria-hidden="true">|</span><a href="/en/" hreflang="en" lang="en">EN</a></nav>
         <a class="btn btn-gold btn-sm" href="https://wa.me/6287730000373" data-wa="Halo Moegi Digital, saya mau konsultasi soal pengelolaan media sosial bisnis saya." target="_blank" rel="noopener">
           <svg aria-hidden="true"><use href="#icon-wa"></use></svg>WhatsApp
         </a>
